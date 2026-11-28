@@ -1,4 +1,4 @@
-# 👋 Hey, I'm Mahmoud El Desouki
+
 
 <!-- HERO BANNER -->
 <p align="center">
@@ -8,7 +8,7 @@
     alt="Mahmoud El Desouki - Computer Science and AI Student"
   />
 </p>
-
+# 👋 Hey, I'm Mahmoud El Desouki
 <p align="center">
   <a href="https://www.linkedin.com/in/mahmoud-el-desouki/">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
