@@ -42,25 +42,51 @@
     &gt; Hello, I'm
   </text>
 
-  <!-- Name (static, always visible) -->
-  <text x="80" y="195"
-        font-family="'Segoe UI', Arial, Helvetica, sans-serif"
-        font-size="61"
-        font-weight="bold"
-        fill="#FFFFFF">
-    Mahmoud El Desouki
-  </text>
+  <!-- Name: typed letter by letter (0.12s per letter, starts at 0.8s) -->
+  <g font-family="Consolas, 'Courier New', monospace"
+     font-size="60" font-weight="bold" fill="#FFFFFF">
+    <text x="80"  y="195" opacity="0">M<set attributeName="opacity" to="1" begin="0.80s" fill="freeze"/></text>
+    <text x="116" y="195" opacity="0">a<set attributeName="opacity" to="1" begin="0.92s" fill="freeze"/></text>
+    <text x="152" y="195" opacity="0">h<set attributeName="opacity" to="1" begin="1.04s" fill="freeze"/></text>
+    <text x="188" y="195" opacity="0">m<set attributeName="opacity" to="1" begin="1.16s" fill="freeze"/></text>
+    <text x="224" y="195" opacity="0">o<set attributeName="opacity" to="1" begin="1.28s" fill="freeze"/></text>
+    <text x="260" y="195" opacity="0">u<set attributeName="opacity" to="1" begin="1.40s" fill="freeze"/></text>
+    <text x="296" y="195" opacity="0">d<set attributeName="opacity" to="1" begin="1.52s" fill="freeze"/></text>
+
+    <text x="368" y="195" opacity="0">E<set attributeName="opacity" to="1" begin="1.76s" fill="freeze"/></text>
+    <text x="404" y="195" opacity="0">l<set attributeName="opacity" to="1" begin="1.88s" fill="freeze"/></text>
+
+    <text x="476" y="195" opacity="0">D<set attributeName="opacity" to="1" begin="2.12s" fill="freeze"/></text>
+    <text x="512" y="195" opacity="0">e<set attributeName="opacity" to="1" begin="2.24s" fill="freeze"/></text>
+    <text x="548" y="195" opacity="0">s<set attributeName="opacity" to="1" begin="2.36s" fill="freeze"/></text>
+    <text x="584" y="195" opacity="0">o<set attributeName="opacity" to="1" begin="2.48s" fill="freeze"/></text>
+    <text x="620" y="195" opacity="0">u<set attributeName="opacity" to="1" begin="2.60s" fill="freeze"/></text>
+    <text x="656" y="195" opacity="0">k<set attributeName="opacity" to="1" begin="2.72s" fill="freeze"/></text>
+    <text x="692" y="195" opacity="0">i<set attributeName="opacity" to="1" begin="2.84s" fill="freeze"/></text>
+  </g>
+
+  <!-- Cursor: moves with the typing, then keeps blinking -->
+  <rect x="80" y="145" width="5" height="58" rx="2" fill="#14B8A6">
+    <animate attributeName="x"
+             calcMode="discrete"
+             values="80;116;152;188;224;260;296;332;368;404;440;476;512;548;584;620;656;692;728"
+             dur="2.28s" begin="0.8s" fill="freeze"/>
+    <animate attributeName="opacity"
+             values="1;0;1"
+             dur="0.8s" begin="0s"
+             repeatCount="indefinite"/>
+  </rect>
 
   <!-- Accent line -->
-  <rect x="85" y="220" width="0" height="4" rx="2" fill="url(#cyan)">
+  <rect x="85" y="225" width="0" height="4" rx="2" fill="url(#cyan)">
     <animate attributeName="width"
              from="0" to="90"
-             dur="0.6s" begin="1s"
+             dur="0.6s" begin="3.1s"
              fill="freeze"/>
   </rect>
 
   <!-- Subtitle -->
-  <text x="85" y="265"
+  <text x="85" y="270"
         font-family="Arial, Helvetica, sans-serif"
         font-size="23"
         fill="#E6FFFB"
@@ -68,12 +94,12 @@
     Computer Science &amp; AI Student
     <animate attributeName="opacity"
              from="0" to="1"
-             dur="1s" begin="1.4s"
+             dur="1s" begin="3.3s"
              fill="freeze"/>
   </text>
 
   <!-- Focus -->
-  <text x="85" y="305"
+  <text x="85" y="308"
         font-family="Arial, Helvetica, sans-serif"
         font-size="16"
         letter-spacing="2"
@@ -82,7 +108,7 @@
     DATA ANALYTICS  |  AI ENGINEERING
     <animate attributeName="opacity"
              from="0" to="1"
-             dur="1s" begin="2s"
+             dur="1s" begin="3.8s"
              fill="freeze"/>
   </text>
 
