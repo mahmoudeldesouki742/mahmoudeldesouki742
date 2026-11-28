@@ -3,7 +3,7 @@
 <!-- HERO BANNER -->
 <p align="center">
   <img
-    src="./assets/profile-banner.svg"
+    src="https://raw.githubusercontent.com/mahmoudeldesouki742/mahmoudeldesouki742/main/assets/profile-banner.svg"
     width="100%"
     alt="Mahmoud El Desouki - Computer Science and AI Student"
   />
