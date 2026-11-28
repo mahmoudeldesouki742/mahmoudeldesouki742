@@ -128,15 +128,17 @@ A collaborative software engineering project designed to simplify laboratory equ
 </p>
 
 ---
-
 ## 🔥 Contribution Activity
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=mahmoudeldesouki742&theme=tokyo-night&hide_border=true&area=true" width="100%"/>
-</p>
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=mahmoudeldesouki742&theme=tokyonight&no-frame=true&row=1&column=6" width="100%"/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)"
+      srcset="https://raw.githubusercontent.com/mahmoudeldesouki742/mahmoudeldesouki742/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)"
+      srcset="https://raw.githubusercontent.com/mahmoudeldesouki742/mahmoudeldesouki742/output/github-snake.svg" />
+    <img alt="GitHub Contribution Snake"
+      src="https://raw.githubusercontent.com/mahmoudeldesouki742/mahmoudeldesouki742/output/github-snake.svg" />
+  </picture>
 </p>
 
 ---
