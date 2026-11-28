@@ -1,14 +1,13 @@
 
 
-<!-- HERO BANNER -->
 <p align="center">
   <img
     src="https://raw.githubusercontent.com/mahmoudeldesouki742/mahmoudeldesouki742/main/assets/profile-banner.svg"
     width="100%"
-    alt="Mahmoud El Desouki - Computer Science and AI Student"
+    alt="Mahmoud El Desouki"
   />
 </p>
-# 👋 Hey, I'm Mahmoud El Desouki
+
 <p align="center">
   <a href="https://www.linkedin.com/in/mahmoud-el-desouki/">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
