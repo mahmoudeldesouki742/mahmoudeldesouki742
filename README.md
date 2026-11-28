@@ -1,4 +1,18 @@
-# Hey, I'm Mahmoud El Desouki 👋
+# 👋 Hey, I'm Mahmoud El Desouki
+
+<!-- HERO BANNER -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B3D3B,50:0D9488,100:14B8A6&height=220&section=header&text=Mahmoud%20El%20Desouki&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Computer%20Science%20%26%20AI%20Student%20%7C%20Data%20Analytics%20%7C%20Aspiring%20AI%20Engineer&descSize=14&descAlignY=58" width="100%" />
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/mahmoud-el-desouki/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+  <a href="https://github.com/mahmoudeldesouki742">
+    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+</p>
 
 ### Computer Science & AI Student | Data Analytics | Aspiring AI Engineer
 
@@ -52,26 +66,34 @@ Currently, I'm strengthening my foundations in computer science, building practi
 
 ---
 
-## 📌 Featured Projects
+## 🏆 Featured Projects
 
-### 📊 [Favorita Grocery Sales Forecasting](https://github.com/mahmoudeldesouki742/Data-Analysis-Portfolio-)
+### 📊 Data Analytics Portfolio
 
-An extensive data analytics and forecasting project using the Corporación Favorita dataset.
+<a href="https://github.com/mahmoudeldesouki742/Data-Analysis-Portfolio-">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=mahmoudeldesouki742&repo=Data-Analysis-Portfolio-&theme=tokyonight&hide_border=true" width="100%"/>
+</a>
+
+**Selected projects:**
+
+**1. Favorita Grocery Sales Forecasting**
 
 - Processed and explored over **125 million cleaned training records**.
 - Used Python and Polars for large-scale data processing.
 - Investigated sales patterns, promotions, stores, products, and external factors.
 - Focused on data quality, exploratory analysis, and forecasting.
 
-### 🛒 [Retail Store Sales – Data Cleaning & Analysis](https://github.com/mahmoudeldesouki742/Data-Analysis-Portfolio-)
-
-A practical project focused on transforming messy retail data into meaningful analytical insights.
+**2. Retail Store Sales – Data Cleaning & Analysis**
 
 - Data cleaning and preprocessing using Python.
 - Exploratory Data Analysis.
 - Data visualization and interactive Power BI reporting.
 
-### 🧪 [LabShare – Laboratory Management System](https://github.com/mahmoudeldesouki742/Lab-Share-Project-)
+### 🧪 LabShare – Laboratory Management System
+
+<a href="https://github.com/mahmoudeldesouki742/Lab-Share-Project-">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=mahmoudeldesouki742&repo=Lab-Share-Project-&theme=tokyonight&hide_border=true" width="100%"/>
+</a>
 
 A collaborative software engineering project designed to simplify laboratory equipment management and reservations.
 
@@ -94,13 +116,28 @@ A collaborative software engineering project designed to simplify laboratory equ
 
 ---
 
-## 📈 GitHub Overview
+## 📊 GitHub Statistics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=mahmoudeldesouki742&show_icons=true&theme=tokyonight&hide_border=true)
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=mahmoudeldesouki742&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mahmoudeldesouki742&layout=compact&theme=tokyonight&hide_border=true" />
+</p>
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=mahmoudeldesouki742&layout=compact&theme=tokyonight&hide_border=true)
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=mahmoudeldesouki742&theme=tokyonight&hide_border=true" width="75%" />
+</p>
 
-![GitHub Streak](https://streak-stats.demolab.com?user=mahmoudeldesouki742&theme=tokyonight&hide_border=true)
+---
+
+## 🔥 Contribution Activity
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=mahmoudeldesouki742&theme=tokyo-night&hide_border=true&area=true" width="100%"/>
+</p>
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=mahmoudeldesouki742&theme=tokyonight&no-frame=true&row=1&column=6" width="100%"/>
+</p>
 
 ---
 
@@ -108,8 +145,14 @@ A collaborative software engineering project designed to simplify laboratory equ
 
 I'm always interested in connecting with developers, engineers, and people passionate about technology, AI, and data.
 
-- 💼 [LinkedIn](https://www.linkedin.com/in/mahmoud-el-desouki/)
-- 🐙 [GitHub](https://github.com/mahmoudeldesouki742)
+<p align="center">
+  <a href="https://www.linkedin.com/in/mahmoud-el-desouki/">
+    <img src="https://img.shields.io/badge/LinkedIn-Mahmoud%20El%20Desouki-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+  <a href="https://github.com/mahmoudeldesouki742">
+    <img src="https://img.shields.io/badge/GitHub-mahmoudeldesouki742-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+</p>
 
 ---
 
@@ -117,4 +160,10 @@ I'm always interested in connecting with developers, engineers, and people passi
 
 > Don't just learn technologies. Understand them, build with them, and use them to solve real-world problems.
 
-**Always learning. Always building. Always improving.** 🚀
+<p align="center">
+  <b>Always Learning. Always Building. Always Improving. 🚀</b>
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:14B8A6,100:0B3D3B&height=100&section=footer" width="100%"/>
+</p>
