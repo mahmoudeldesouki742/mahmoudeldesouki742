@@ -2,7 +2,11 @@
 
 <!-- HERO BANNER -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B3D3B,50:0D9488,100:14B8A6&height=220&section=header&text=Mahmoud%20El%20Desouki&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Computer%20Science%20%26%20AI%20Student%20%7C%20Data%20Analytics%20%7C%20Aspiring%20AI%20Engineer&descSize=14&descAlignY=58" width="100%" />
+  <img
+    src="./assets/profile-banner.svg"
+    width="100%"
+    alt="Mahmoud El Desouki - Computer Science and AI Student"
+  />
 </p>
 
 <p align="center">
