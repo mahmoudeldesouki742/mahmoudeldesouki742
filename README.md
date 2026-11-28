@@ -2,7 +2,7 @@
 
 <p align="center">
   <img
-    src="https://raw.githubusercontent.com/mahmoudeldesouki742/mahmoudeldesouki742/main/assets/profile-banner.svg"
+    src="https://raw.githubusercontent.com/mahmoudeldesouki742/mahmoudeldesouki742/main/assets/profile-banner.svg?v=2"
     width="100%"
     alt="Mahmoud El Desouki"
   />
