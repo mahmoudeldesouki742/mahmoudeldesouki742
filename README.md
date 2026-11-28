@@ -1,8 +1,6 @@
-
-
 <p align="center">
   <img
-    src="https://raw.githubusercontent.com/mahmoudeldesouki742/mahmoudeldesouki742/main/assets/profile-banner.svg?v=2"
+    src="https://raw.githubusercontent.com/mahmoudeldesouki742/mahmoudeldesouki742/main/assets/profile-banner.svg?v=5"
     width="100%"
     alt="Mahmoud El Desouki"
   />
