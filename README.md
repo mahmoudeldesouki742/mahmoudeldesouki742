@@ -55,6 +55,10 @@ From messy data to clear reports: cleaning, exploratory analysis and interactive
   <code>Pandas</code> <code>NumPy</code> <code>Polars</code> <code>Power BI</code> <code>Excel</code> <code>Jupyter</code> <code>n8n</code>
 </p>
 
+## Live activity
+
+<p align="center"><img src="https://raw.githubusercontent.com/mahmoudeldesouki742/mahmoudeldesouki742/stats/stats.svg" width="100%" alt="GitHub streak, contributions and commits" /></p>
+
 ## Activity
 
 <p align="center">
