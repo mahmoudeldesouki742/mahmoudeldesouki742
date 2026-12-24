@@ -5,14 +5,13 @@
   <a href="mailto:mahmoudeldesouki.contact@gmail.com"><img src="https://img.shields.io/badge/Email-0F1623?style=for-the-badge&logo=gmail&logoColor=6EA8FE" alt="Email" /></a>
 </p>
 
-```python
-mahmoud = {
-    "studying": "Computer Science & AI @ Benha University",
-    "building": ["data analytics projects", "intelligent systems"],
-    "exploring": ["machine learning", "backend", "AI agents"],
-    "goal": "AI Engineer",
-}
-```
+<p align="center"><img src="./assets/ai-core.svg" width="100%" alt="AI core connected to data analytics, machine learning, backend and AI agents" /></p>
+
+<p align="center">Computer Science &amp; AI at <b>Benha University</b>, working toward becoming an AI Engineer.</p>
+
+## My AI journey
+
+<p align="center"><img src="./assets/ai-journey.svg" width="100%" alt="Journey: C++ problem solving, 125M+ records, 100K+ orders, LabShare, Power BI certificate, next machine learning and AI engineering" /></p>
 
 ## How I work with data
 
